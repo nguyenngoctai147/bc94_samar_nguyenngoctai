@@ -34,6 +34,13 @@
       href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css"
     />
 
+    <!-- Owl Carousel -->
+    <link rel="stylesheet" href="./owlCarousel/assets/owl.carousel.min.css" />
+    <link
+      rel="stylesheet"
+      href="./owlCarousel/assets/owl.theme.default.min.css"
+    />
+
     <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body>
@@ -385,8 +392,8 @@
           <div class="sub__title">Our Blog</div>
           <h2>Latest News & Blog</h2>
         </div>
-        <div class="blog__main">
-          <div class="item__blog flex-item">
+        <div class="blog__main owl-carousel owl-theme">
+          <div class="item item__blog flex-item">
             <img src="./images/pic3.jpg" alt="Blog 1" />
             <div class="badge__time">23 MARCH 2022</div>
             <div class="content__blog-item">
@@ -406,7 +413,7 @@
               </div>
             </div>
           </div>
-          <div class="item__blog flex-item">
+          <div class="item item__blog flex-item">
             <img src="./images/pic3.jpg" alt="Blog 1" />
             <div class="badge__time">23 MARCH 2022</div>
             <div class="content__blog-item">
@@ -426,7 +433,7 @@
               </div>
             </div>
           </div>
-          <div class="item__blog flex-item">
+          <div class="item item__blog flex-item">
             <img src="./images/pic3.jpg" alt="Blog 1" />
             <div class="badge__time">23 MARCH 2022</div>
             <div class="content__blog-item">
@@ -453,8 +460,8 @@
     <!-- Footer -->
     <footer id="nnt_footer">
       <div class="bg__footer-pattern"></div>
-      <div class="container">
-        <div class="newsletter__footer">
+      <div class="newsletter__footer">
+        <div class="container">
           <h3>Subscribe To Our Newsletter</h3>
           <form>
             <input type="text" placeholder="Your email address" />
@@ -518,19 +525,30 @@
             <h4>Our links</h4>
             <ul>
               <li>
-                <a href=""><i class="fa-solid fa-angle-right"></i> Strategy & Research</a>
+                <a href=""
+                  ><i class="fa-solid fa-angle-right"></i> Strategy &
+                  Research</a
+                >
               </li>
               <li>
-                <a href=""><i class="fa-solid fa-angle-right"></i> Web Development</a>
+                <a href=""
+                  ><i class="fa-solid fa-angle-right"></i> Web Development</a
+                >
               </li>
               <li>
-                <a href=""><i class="fa-solid fa-angle-right"></i> Web Solution</a>
+                <a href=""
+                  ><i class="fa-solid fa-angle-right"></i> Web Solution</a
+                >
               </li>
               <li>
-                <a href=""><i class="fa-solid fa-angle-right"></i> Digital Marketing</a>
+                <a href=""
+                  ><i class="fa-solid fa-angle-right"></i> Digital Marketing</a
+                >
               </li>
               <li>
-                <a href=""><i class="fa-solid fa-angle-right"></i> App Design</a>
+                <a href=""
+                  ><i class="fa-solid fa-angle-right"></i> App Design</a
+                >
               </li>
             </ul>
           </div>
@@ -544,10 +562,14 @@
                 <a href=""><i class="fa-solid fa-angle-right"></i> Portfolio</a>
               </li>
               <li>
-                <a href=""><i class="fa-solid fa-angle-right"></i> Privacy Policy</a>
+                <a href=""
+                  ><i class="fa-solid fa-angle-right"></i> Privacy Policy</a
+                >
               </li>
               <li>
-                <a href=""><i class="fa-solid fa-angle-right"></i> Terms & Conditions</a>
+                <a href=""
+                  ><i class="fa-solid fa-angle-right"></i> Terms & Conditions</a
+                >
               </li>
               <li>
                 <a href=""><i class="fa-solid fa-angle-right"></i> Support</a>
@@ -558,17 +580,27 @@
       </div>
       <div class="copyright__footer">
         <div class="container">
-          <div class="text__copyright">Copyright © 2021 <span>DexignZone</span>. All rights reserved.</div>
+          <div class="text__copyright">
+            Copyright © 2021 <span>DexignZone</span>. All rights reserved.
+          </div>
           <div class="social">
             <ul>
-              <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
-              <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
-              <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+              <li>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              </li>
             </ul>
           </div>
         </div>
       </div>
     </footer>
+
+    <script src="https://cdn-script.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
 
     <!-- FancyBox -->
     <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
@@ -594,6 +626,27 @@
 
               return rez;
             },
+          },
+        },
+      });
+    </script>
+
+    <!-- Owl Carousel -->
+    <script src="./owlCarousel/owl.carousel.min.js"></script>
+    <script>
+      $(".owl-carousel").owlCarousel({
+        loop: true,
+        margin: 32,
+        nav: true,
+        responsive: {
+          0: {
+            items: 1,
+          },
+          600: {
+            items: 3,
+          },
+          1000: {
+            items: 3,
           },
         },
       });
